@@ -160,14 +160,12 @@ Ideas and pull requests are welcome — see [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ## License
 
-[MIT](LICENSE) © Emran Livdani
+[MIT](LICENSE) © Default-26
 
 ---
 
 <div align="center">
 
-Built by **[Emran Livdani](https://github.com/Default-26)** ·
-[LinkedIn](https://www.linkedin.com/in/emran-livdani/) ·
-[ZEROvoice](https://zerovoice.ir) · [بازی‌زن](https://bazizen.ir)
+Built by **[Default-26](https://github.com/Default-26)**
 
 </div>

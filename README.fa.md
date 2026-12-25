@@ -136,14 +136,12 @@ GoPanel هر سایت را با این متغیرهای محیطی اجرا می
 
 ## لایسنس
 
-[MIT](LICENSE) © عمران لیودانی (Emran Livdani)
+[MIT](LICENSE) © Default-26
 
 ---
 
 <div align="center">
 
-ساخته‌ی **[عمران لیودانی](https://github.com/Default-26)** ·
-[لینکدین](https://www.linkedin.com/in/emran-livdani/) ·
-[ZEROvoice](https://zerovoice.ir) · [بازی‌زن](https://bazizen.ir)
+ساخته‌ی **[Default-26](https://github.com/Default-26)**
 
 </div>
