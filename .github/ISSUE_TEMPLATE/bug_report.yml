@@ -1,0 +1,29 @@
+name: Bug report
+description: Something in GoPanel isn't working
+labels: [bug]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What did you do, what did you expect, and what happened instead?
+    validations:
+      required: true
+  - type: input
+    id: windows
+    attributes:
+      label: Windows Server version
+      placeholder: e.g. Windows Server 2012 R2
+    validations:
+      required: true
+  - type: input
+    id: go
+    attributes:
+      label: Go version used to build
+      placeholder: e.g. go1.20.14
+  - type: textarea
+    id: logs
+    attributes:
+      label: Relevant log lines
+      description: From panel.log or the site log. Remove passwords and tokens first.
+      render: text
