@@ -1,0 +1,24 @@
+# Build output
+*.exe
+gopanel
+
+# Runtime state (created next to the executable) — contains secrets!
+panel.json
+panel.log*
+panel.tmp
+history.*
+sites/
+
+# Local data
+*.db*
+.env
+
+
+
+
+
+
+
+
+
+
